@@ -1,0 +1,4 @@
+include CHANGELOG.md LICENSE MODELS.md README.md pyproject.toml
+recursive-include examples *.py
+recursive-include scripts *.py
+recursive-include tests *.py
